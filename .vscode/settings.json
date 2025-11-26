@@ -1,0 +1,28 @@
+{
+    "files.associations": {
+        "*.h": "c",
+        "array": "c",
+        "string_view": "c",
+        "initializer_list": "c",
+        "ranges": "c",
+        "utility": "c",
+        "compare": "c",
+        "functional": "c",
+        "ostream": "c",
+        "tuple": "c",
+        "type_traits": "c"
+    },
+    "files.exclude": {
+        "**/.DS_Store": true,
+        "**/.git": true,
+        "**/.hg": true,
+        "**/.svn": true,
+        "**/CVS": true,
+        "**/Thumbs.db": true
+    },
+    "files.autoGuessEncoding": false,
+    "files.encoding": "gb2312",
+    "C_Cpp.errorSquiggles": "disabled",
+
+
+}

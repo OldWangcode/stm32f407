@@ -1,0 +1,35 @@
+{
+    "configurations": [
+        {
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true
+            },
+            "cStandard": "c99",
+            "compilerPath": "D:/software/stm32/YXC/Docments/gcc-arm-none-eabi-10.3-2021.10-win32/gcc-arm-none-eabi-10.3-2021.10\\bin/arm-none-eabi-gcc.exe",
+            "cppStandard": "c++11",
+            "defines": [
+                "STM32F40_41xxx",
+                "USE_STDPERIPH_DRIVER"
+            ],
+            "includePath": [
+                "app",
+                "app/inc",
+                "third_lib/crc",
+                "third_lib/ringbuffer",
+                "third_lib/easylogger",
+                "driver/console",
+                "driver/BL_USART",
+                "driver/KEY",
+                "driver/LED",
+                "driver/STM32_FLASH",
+                "driver/TIM_DELAY",
+                "firmware/cmsis/core",
+                "firmware/cmsis/device",
+                "firmware/driver/inc"
+            ],
+            "intelliSenseMode": "windows-gcc-arm",
+            "name": "stm32f407"
+        }
+    ],
+    "version": 4
+}
